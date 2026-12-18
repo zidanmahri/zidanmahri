@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="985" height="530" viewBox="0 0 985 530" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">
+<style>
+text,tspan{white-space:pre}
+.text{fill:#c9d1d9}.key{fill:#ffa657}.value{fill:#a5d6ff}
+.dots{fill:#484f58}.header{fill:#3fb950;font-weight:700}
+.line{opacity:0;animation:show .35s ease-out forwards}
+@keyframes show{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+.art{opacity:0;animation:fade 1.2s ease-out forwards}
+@keyframes fade{to{opacity:1}}
+.cursor{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+</style>
+<defs>
+<linearGradient id="art" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#fb923c"/></linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="984" height="529" rx="14" fill="#0d1117" stroke="#30363d"/>
+<text class="art" font-size="14" fill="url(#art)">
+<tspan x="22" y="36">                                  .%@@@@@@@#   -#+</tspan>
+<tspan x="22" y="53">                                 :#@@@@@@%=  :+%*</tspan>
+<tspan x="22" y="70">                                =%@@@@@@%-  :#%*</tspan>
+<tspan x="22" y="87">                               *%@@@@@@*   .+#*</tspan>
+<tspan x="22" y="104">                             .%@@@@@@@*   -+#+</tspan>
+<tspan x="22" y="121">                            -%@@@@@@%+  -*%%+</tspan>
+<tspan x="22" y="138">*+=:.                .-===:=@@@@@@@%*  +%%#-</tspan>
+<tspan x="22" y="155">%###*+===-.        -#@@@%##@@@@@@@@*  +%@#</tspan>
+<tspan x="22" y="172">%#*+++*###*+=:    *@@@@@@@@@@@@@@@#  #%%+</tspan>
+<tspan x="22" y="189">%@%%%%%%***+==-::%@@@%%%@@@@%%%@@#:=%@@:</tspan>
+<tspan x="22" y="206">*+*##**%%%%#+=-=#@@@@#%@@%###%%*++%@@#</tspan>
+<tspan x="22" y="223">@@@%#*+==++***#%@@@%%%%%#+****+#%@@%*</tspan>
+<tspan x="22" y="240"> :=*#%%%%##*++#@@@#----::=***#%%###*+:</tspan>
+<tspan x="22" y="257">       .-+#%###%@% .-#%%####*+:   -@%@-</tspan>
+<tspan x="22" y="274">              .=@#   -:..          %@@@.</tspan>
+<tspan x="22" y="291">                .*:                 #@@@.</tspan>
+<tspan x="22" y="308">                                     @@@%</tspan>
+<tspan x="22" y="325">                                      %@@-</tspan>
+<tspan x="22" y="342">                                   .  #@@-</tspan>
+<tspan x="22" y="359">                                -*%@@%%@%</tspan>
+<tspan x="22" y="376">                             +*+#%%%@@@@%:</tspan>
+<tspan x="22" y="393">                             .+%@@@%%=*@@@#:</tspan>
+<tspan x="22" y="410">                                :#%*.   *%@@#</tspan>
+<tspan x="22" y="427">                                 .#%*.    *@@@=</tspan>
+<tspan x="22" y="444">                                   *@%#.    %@@%</tspan>
+<tspan x="22" y="461">                                     #@@#=   =@@@=</tspan>
+<tspan x="22" y="478">                                       *@@%#:  #@@*</tspan>
+<tspan x="22" y="495">                                         +@@@@=.#@@%=</tspan>
+</text>
+<text class="line" style="animation-delay:0.15s" x="505" y="40" font-size="15"><tspan class="header">zidan@mahri</tspan></text>
+<text class="line" style="animation-delay:0.22s" x="505" y="61" font-size="15"><tspan class="dots">------------------------------------------------</tspan></text>
+<text class="line" style="animation-delay:0.29s" x="505" y="82" font-size="15"><tspan class="dots">. </tspan><tspan class="key">Location</tspan><tspan class="text">: </tspan><tspan class="dots">.......................... </tspan><tspan class="value">Indonesia</tspan></text>
+<text class="line" style="animation-delay:0.36s" x="505" y="103" font-size="15"><tspan class="dots">. </tspan><tspan class="key">Role</tspan><tspan class="text">: </tspan><tspan class="dots">.......................... </tspan><tspan class="value">Web developer</tspan></text>
+<text class="line" style="animation-delay:0.43s" x="505" y="124" font-size="15"><tspan class="dots">. </tspan><tspan class="key">Uptime</tspan><tspan class="text">: </tspan><tspan class="dots">................. </tspan><tspan class="value">on GitHub since 2019</tspan></text>
+<text class="line" style="animation-delay:0.50s" x="505" y="145" font-size="15"><tspan class="dots">. </tspan><tspan class="key">Working.On</tspan><tspan class="text">: </tspan><tspan class="dots">...................... </tspan><tspan class="value">Numerus ERP</tspan></text>
+<text class="line" style="animation-delay:0.57s" x="505" y="166" font-size="15"><tspan class="dots">. </tspan><tspan class="key">Side.Quest</tspan><tspan class="text">: </tspan><tspan class="dots">.......... </tspan><tspan class="value">Discord bots for Roblox</tspan></text>
+<text class="line" style="animation-delay:0.71s" x="505" y="208" font-size="15"><tspan class="dots">. </tspan><tspan class="key">Languages.Code</tspan><tspan class="text">: </tspan><tspan class="dots">.. </tspan><tspan class="value">JavaScript, TypeScript, PHP</tspan></text>
+<text class="line" style="animation-delay:0.78s" x="505" y="229" font-size="15"><tspan class="dots">. </tspan><tspan class="key">Languages.Also</tspan><tspan class="text">: </tspan><tspan class="dots">.................. </tspan><tspan class="value">Python, Lua</tspan></text>
+<text class="line" style="animation-delay:0.85s" x="505" y="250" font-size="15"><tspan class="dots">. </tspan><tspan class="key">Frontend</tspan><tspan class="text">: </tspan><tspan class="dots">.......... </tspan><tspan class="value">React, Vite, Tailwind CSS</tspan></text>
+<text class="line" style="animation-delay:0.92s" x="505" y="271" font-size="15"><tspan class="dots">. </tspan><tspan class="key">Backend</tspan><tspan class="text">: </tspan><tspan class="dots">........... </tspan><tspan class="value">Laravel, Node.js, Express</tspan></text>
+<text class="line" style="animation-delay:0.99s" x="505" y="292" font-size="15"><tspan class="dots">. </tspan><tspan class="key">Data</tspan><tspan class="text">: </tspan><tspan class="dots">..................... </tspan><tspan class="value">Prisma, PostgreSQL</tspan></text>
+<text class="line" style="animation-delay:1.06s" x="505" y="313" font-size="15"><tspan class="dots">. </tspan><tspan class="key">Deploy</tspan><tspan class="text">: </tspan><tspan class="dots">......... </tspan><tspan class="value">Vercel, GitHub Pages, cPanel</tspan></text>
+<text class="line" style="animation-delay:1.20s" x="505" y="355" font-size="15"><tspan class="text">- Contact </tspan><tspan class="dots">--------------------------------------</tspan></text>
+<text class="line" style="animation-delay:1.27s" x="505" y="376" font-size="15"><tspan class="dots">. </tspan><tspan class="key">Instagram</tspan><tspan class="text">: </tspan><tspan class="dots">....................... </tspan><tspan class="value">@zidanmahri</tspan></text>
+<text class="line" style="animation-delay:1.34s" x="505" y="397" font-size="15"><tspan class="dots">. </tspan><tspan class="key">Telegram</tspan><tspan class="text">: </tspan><tspan class="dots">........................ </tspan><tspan class="value">@zidanmahri</tspan></text>
+<text class="line" style="animation-delay:1.41s" x="505" y="418" font-size="15"><tspan class="dots">. </tspan><tspan class="key">Email</tspan><tspan class="text">: </tspan><tspan class="dots">................ </tspan><tspan class="value">zidanmahri71@gmail.com</tspan></text>
+<rect class="line" style="animation-delay:1.48s" x="505" y="429" width="26" height="18" rx="3" fill="#f85149"/>
+<rect class="line" style="animation-delay:1.48s" x="535" y="429" width="26" height="18" rx="3" fill="#3fb950"/>
+<rect class="line" style="animation-delay:1.48s" x="565" y="429" width="26" height="18" rx="3" fill="#d29922"/>
+<rect class="line" style="animation-delay:1.48s" x="595" y="429" width="26" height="18" rx="3" fill="#58a6ff"/>
+<rect class="line" style="animation-delay:1.48s" x="625" y="429" width="26" height="18" rx="3" fill="#bc8cff"/>
+<rect class="line" style="animation-delay:1.48s" x="655" y="429" width="26" height="18" rx="3" fill="#39c5cf"/>
+<rect class="line" style="animation-delay:1.48s" x="685" y="429" width="26" height="18" rx="3" fill="#ffa657"/>
+<rect class="line" style="animation-delay:1.48s" x="715" y="429" width="26" height="18" rx="3" fill="#8b949e"/>
+<text class="line" style="animation-delay:1.68s" x="505" y="476" font-size="15"><tspan class="header">zidan@mahri</tspan><tspan class="text">:</tspan><tspan class="value">~</tspan><tspan class="text">$ </tspan></text>
+<rect class="cursor" x="640.5" y="463" width="9" height="17" fill="#c9d1d9"/>
+</svg>
